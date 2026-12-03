@@ -10,4 +10,4 @@
 * `transcripcion.txt`: Transcripción completa de la presentación en vídeo.
 
 ## Vídeo explicativo del proyecto
-* **Enlace a la presentación:** [Ver vídeo en YouTube](](https://youtu.be/KzDU4OF8QBs?si=DaFK1qwIQ22s7m6g))
+* **Enlace a la presentación:** [Ver vídeo en YouTube](]https://youtu.be/KzDU4OF8QBs?si=DaFK1qwIQ22s7m6g)
